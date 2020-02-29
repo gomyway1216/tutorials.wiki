@@ -21,3 +21,6 @@ http://pages.cs.wisc.edu/~akella/CS640/F19/index.html
 
 ### Math 340
 http://www.math.wisc.edu/~kent/Math340.Fall.2018.html
+
+### CS Department
+https://www.cs.wisc.edu/
