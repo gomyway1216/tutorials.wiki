@@ -4,6 +4,9 @@ http://pages.cs.wisc.edu/~cs240-1/
 ### CS 252
 http://pages.cs.wisc.edu/~adilgsm/cs252/Fall2017/
 
+### CS 300
+https://cs300-www.cs.wisc.edu/
+
 ### CS 400
 https://pages.cs.wisc.edu/~deppeler/cs400/html/
 
