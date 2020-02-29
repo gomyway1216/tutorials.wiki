@@ -1,6 +1,9 @@
 ### CS 240
 http://pages.cs.wisc.edu/~cs240-1/
 
+### CS 400
+https://pages.cs.wisc.edu/~deppeler/cs400/html/
+
 ### CS 537
 http://pages.cs.wisc.edu/~shivaram/cs537-sp19/
 
