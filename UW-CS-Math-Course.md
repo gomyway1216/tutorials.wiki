@@ -10,5 +10,8 @@ http://pages.cs.wisc.edu/~dyer/cs534/notes-toc.html
 ### CS 537
 http://pages.cs.wisc.edu/~shivaram/cs537-sp19/
 
+### CS 540
+http://pages.cs.wisc.edu/~dyer/cs540/
+
 ### Math 340
 http://www.math.wisc.edu/~kent/Math340.Fall.2018.html
