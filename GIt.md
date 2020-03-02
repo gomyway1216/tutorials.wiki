@@ -8,3 +8,7 @@ https://www.educative.io/edpresso/the-fatal-refusing-to-merge-unrelated-historie
 
 ### Move all uncommitted changes to a new branch and revert the existing branch to HEAD
 https://gist.github.com/tonylukasavage/5672490
+<br />
+<br />
+### Renaming a existing repository
+https://help.github.com/en/enterprise/2.13/user/articles/renaming-a-repository
