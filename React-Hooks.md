@@ -13,3 +13,8 @@ https://www.youtube.com/watch?v=lhMKvyLRWo0
 useMemo vs useCallback
 <br />
 https://kentcdodds.com/blog/usememo-and-usecallback
+<br />
+<br />
+Only call Hooks at the top level. Don’t call Hooks inside loops, conditions, or nested functions.
+<br />
+Only call Hooks from React function components. Don’t call Hooks from regular JavaScript functions. (There is just one other valid place to call Hooks — your own custom Hooks. We’ll learn about them in a moment.)
