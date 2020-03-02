@@ -24,3 +24,11 @@ Finding group function
 - it could be a post but it is more like a advertisement of group. User could join the group and users can choose the groups to be public and private. So, conversation inside of it can be public/private
 
 ## Rate your companyのようなウェブサイトを作る
+
+## 外国人向けの日本トラベルアプリ
+
+ホテル探し
+現地の人との会話
+英会話で無料案内
+
+日本人と外国人をつなぐアプリ
