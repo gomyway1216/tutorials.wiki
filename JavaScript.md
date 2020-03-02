@@ -5,7 +5,7 @@ https://codeburst.io/javascript-map-vs-foreach-f38111822c0f
 <br />
 <br />
 ## Use async and await to prevent the next line to be executed.
-`javascript
+`js
 const fucName = () async => {
 
 const apiResult = await apiCall()
