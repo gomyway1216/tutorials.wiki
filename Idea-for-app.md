@@ -1,4 +1,4 @@
-コンセプトはみんなで作っていくブログ
+## コンセプトはみんなで作っていくブログ
 >Join Form
 >Contact Form 
 Blog has each section
@@ -22,3 +22,5 @@ Search function
 - this should work for searching blog, user and so on. But first, it should be able to search other user too.
 Finding group function
 - it could be a post but it is more like a advertisement of group. User could join the group and users can choose the groups to be public and private. So, conversation inside of it can be public/private
+
+## Rate your companyのようなウェブサイトを作る
