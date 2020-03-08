@@ -8,3 +8,7 @@ return newRegisteredDrink
  .save()
  .then(newRegisteredDrink => newRegisteredDrink.populate('drinkType').execPopulate())
 ```
+
+
+## How to aggregate with multiple tables
+https://github.com/Automattic/mongoose/issues/5090
