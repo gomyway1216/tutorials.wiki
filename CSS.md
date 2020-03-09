@@ -1,2 +1,5 @@
-### Flexbox
+## Flexbox
 https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+
+## Using multiple CSS classes
+https://stackoverflow.com/questions/33949469/using-css-modules-how-do-i-define-more-than-one-style-name/33949534
