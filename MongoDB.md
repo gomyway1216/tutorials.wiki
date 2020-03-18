@@ -13,5 +13,12 @@ return newRegisteredDrink
 ## How to aggregate with multiple tables
 https://github.com/Automattic/mongoose/issues/5090
 
-## How to do the insertion of multiple rows.
+## How to do the insertion of multiple rows
 https://www.tutorialkart.com/nodejs/mongoose/insert-multiple-documents-to-mongodb/
+
+## Populate multiple fields
+```javascript
+Story
+.find(...)
+.populate('fans author') // space delimited path names
+```
