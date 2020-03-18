@@ -7,9 +7,9 @@ https://stackoverflow.com/questions/33949469/using-css-modules-how-do-i-define-m
 ## Centering the elements
 ### When using flex-direction to row, use
 ```css
-  justify-content: center;
+justify-content: center;
 ```
 ### When using flex-direction to column, use
 ```css
-  align-items: center;
+align-items: center;
 ```
