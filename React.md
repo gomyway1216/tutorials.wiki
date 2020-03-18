@@ -26,3 +26,12 @@ use event.target.name instead of event.target.id, because id would be undefined.
 
 ## uncontrolled and controlled error
 https://github.com/reactstrap/reactstrap/issues/570
+
+## div tag inside p tag is not allowed
+For instance, using material-UI component
+```javascript
+<DialogContentText id="alert-dialog-description">
+  {props.children}
+ </DialogContentText>
+```
+This could also cause the issue. It is because "Text" could include <p> and children could include any other tag.
