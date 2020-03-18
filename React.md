@@ -23,3 +23,6 @@ State update is async and happens when necessary.'
 
 ## for Material-UI select API
 use event.target.name instead of event.target.id, because id would be undefined. 
+
+## uncontrolled and controlled error
+https://github.com/reactstrap/reactstrap/issues/570
