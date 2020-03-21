@@ -13,3 +13,10 @@ justify-content: center;
 ```css
 align-items: center;
 ```
+
+### applying multiple css classname
+```javascript
+className={
+  styles.item && props.drinkCounter < 3 ? styles.drinkCountNormal : styles.drinkCountExceed
+}
+```
