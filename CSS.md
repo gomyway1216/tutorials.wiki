@@ -14,7 +14,7 @@ justify-content: center;
 align-items: center;
 ```
 
-### applying multiple css classname
+### applying css classname conditionary
 ```javascript
 className={
   styles.item && props.drinkCounter < 3 ? styles.drinkCountNormal : styles.drinkCountExceed
