@@ -15,6 +15,9 @@ input UpdateAvailableDrinkListInput {
   eventID: ID!
 }
 ```
+
+## GrapqQL cheatsheet
+https://wehavefaces.net/graphql-shorthand-notation-cheatsheet-17cd715861b6
 This is the correct way. If we do
 ```graphQL
 type CompositeDrink {
