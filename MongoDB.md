@@ -22,3 +22,19 @@ Story
 .find(...)
 .populate('fans author') // space delimited path names
 ```
+
+## String vs ID type
+When using aggregation/search by id which is passed by a string with MongoDB row query
+```javascript
+mongoose.Types.ObjectId(passedID)
+```
+But, if using mongoose, just passing string like
+```javaScript
+event: args.updateAvailableDrinkListInput.eventID,
+```
+```javaScript
+event: mongoose.Types.ObjectId(
+         args.updateAvailableDrinkListInput.eventID
+       )
+```
+Both works. 
