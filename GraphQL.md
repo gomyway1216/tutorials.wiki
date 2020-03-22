@@ -16,8 +16,6 @@ input UpdateAvailableDrinkListInput {
 }
 ```
 
-## GrapqQL cheatsheet
-https://wehavefaces.net/graphql-shorthand-notation-cheatsheet-17cd715861b6
 This is the correct way. If we do
 ```graphQL
 type CompositeDrink {
@@ -26,3 +24,6 @@ type CompositeDrink {
 }
 ```
 This is error. Even though it seems indirect, we always have to use input instead of type for input type.
+
+## GrapqQL info
+https://wehavefaces.net/graphql-shorthand-notation-cheatsheet-17cd715861b6
