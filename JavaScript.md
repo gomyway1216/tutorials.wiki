@@ -11,3 +11,7 @@ const fucName = async () => {
   console.log(apiResult)
 }
 ```
+
+## Understanding Async in forEach
+This is a very useful link to understand async forEach and how to implement it correctly.
+https://codeburst.io/javascript-async-await-with-foreach-b6ba62bbf404
