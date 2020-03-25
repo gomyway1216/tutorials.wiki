@@ -14,6 +14,8 @@ const fucName = async () => {
 
 ## Understanding Async in forEach
 This is a very useful link to understand async forEach and how to implement it correctly.
+
+https://stackoverflow.com/questions/16124032/js-strings-vs-concat-method
 https://codeburst.io/javascript-async-await-with-foreach-b6ba62bbf404
 
 ## String concatenation
