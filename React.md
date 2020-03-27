@@ -35,3 +35,6 @@ For instance, using material-UI component
  </DialogContentText>
 ```
 This could also cause the issue. It is because "Text" could include <p> and children could include any other tag.
+
+## React Animation
+https://www.react-spring.io/
