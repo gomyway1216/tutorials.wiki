@@ -70,4 +70,20 @@ it goes all the way to HTML root.
 
 <img width="394" alt="Screen Shot 2020-03-31 at 9 36 37 AM" src="https://user-images.githubusercontent.com/32227575/78038991-220c9e00-7333-11ea-9b48-60bfcde6542e.png">
 
+fixed stick to the top even scrolling 
 
+<img width="279" alt="Screen Shot 2020-03-31 at 9 46 22 AM" src="https://user-images.githubusercontent.com/32227575/78040039-7fedb580-7334-11ea-9fdf-7311ef99670c.png">
+
+## sticky
+sticky is the combo of absolute and fixed
+
+<img width="419" alt="Screen Shot 2020-03-31 at 9 50 05 AM" src="https://user-images.githubusercontent.com/32227575/78040413-02767500-7335-11ea-9ed2-8e27405486ce.png">
+
+But when we scroll,
+
+<img width="341" alt="Screen Shot 2020-03-31 at 9 52 25 AM" src="https://user-images.githubusercontent.com/32227575/78040649-5719f000-7335-11ea-8d7e-10737a126e24.png">
+
+It becomes the fixed position.
+
+### reference
+https://www.youtube.com/watch?v=jx5jmI0UlXU
