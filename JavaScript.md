@@ -23,3 +23,18 @@ Use array.join("")
 https://2ality.com/2011/10/string-concatenation.html
 
 https://stackoverflow.com/questions/16124032/js-strings-vs-concat-method
+
+## function declaration vs function expression
+```javascript
+console.log(funcD());
+console.log(funcE());
+
+function funcD() {
+  console.log('function declaration');
+}
+
+const funcE = function() {
+  console.log('function expression');
+}
+```
+"function declaration" would be printed, but funcE would throw an error, because it is storing the function to the variable and the console.log occurs before the that. 
