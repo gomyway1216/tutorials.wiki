@@ -37,4 +37,19 @@ const funcE = function() {
   console.log('function expression');
 }
 ```
-"function declaration" would be printed, but funcE would throw an error, because it is storing the function to the variable and the console.log occurs before the that. 
+"function declaration" would be printed, but funcE would throw an error, because it is storing the function to the variable and the console.log occurs before that. 
+
+## Javascript closure
+``` javascript
+function outerFunction(outerVariable) {
+  const outer2 = 'hi';
+  return function innerFunction(innerVariable) {
+    console.log('Outer Oval:', outerVariable);
+    console.log('Outer Oval:', outerVariable);
+    console.log('outer2: ', outer2);
+  }
+}
+
+const newFunction = outerFunction(outerVariable);
+newFunction('inner');
+```
