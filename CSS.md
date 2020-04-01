@@ -87,3 +87,26 @@ It becomes the fixed position.
 
 ### reference
 https://www.youtube.com/watch?v=jx5jmI0UlXU
+
+## Padding vs Margin
+padding is the spacing inside the border and margin is the spacing outside the border.
+
+## build triangle with CSS
+in HTML,
+```html
+<div class="tri>
+</div>
+```
+
+in CSS,
+```css
+.tri {
+  height: 0;
+  width: 0;
+  border-top: 100px solid transparent;
+  border-bottom: 100px solid transparent;
+  border-right: 100px solid yellow;
+}
+```
+
+<img width="352" alt="Screen Shot 2020-04-01 at 11 12 19 AM" src="https://user-images.githubusercontent.com/32227575/78160501-aaf60900-7409-11ea-8fe4-1b9d76ced7f0.png">
