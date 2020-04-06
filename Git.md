@@ -15,3 +15,8 @@ https://help.github.com/en/enterprise/2.13/user/articles/renaming-a-repository
 
 ## Delete commits
 https://stackoverflow.com/questions/1338728/delete-commits-from-a-branch-in-git
+
+## Change commit message
+```
+git commit --amend
+```
