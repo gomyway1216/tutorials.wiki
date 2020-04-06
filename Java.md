@@ -8,3 +8,14 @@
 
 ## Remove an element by value from ArrayList. 
 https://www.geeksforgeeks.org/remove-element-arraylist-java/
+
+## Sorting List vs sorting Array with Lambda
+```java
+ List<String> list = new ArrayList<>();
+ list.add("hello");
+ list.add("hi");
+ list.add("ii");
+ list.sort((a, b) -> a.length() - b.length());
+ // int[][] intervals
+ Arrays.sort(intervals, (a, b) -> a[0] - b[0]);
+```
