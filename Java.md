@@ -19,3 +19,10 @@ https://www.geeksforgeeks.org/remove-element-arraylist-java/
  // int[][] intervals
  Arrays.sort(intervals, (a, b) -> a[0] - b[0]);
 ```
+
+## Convert Arraylist to Array
+```java
+List<int[]> ans = new ArrayList<>();
+int len = ans.size();
+return ans.toArray(new int[len][2]);
+```
