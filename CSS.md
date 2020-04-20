@@ -110,3 +110,31 @@ in CSS,
 ```
 
 <img width="352" alt="Screen Shot 2020-04-01 at 11 12 19 AM" src="https://user-images.githubusercontent.com/32227575/78160501-aaf60900-7409-11ea-8fe4-1b9d76ced7f0.png">
+
+
+## Margin definition from Codementor
+Horizontal margins (left and right), like padding, are always displayed and added together. For example, if two divs with ids #div-one and #div-two, are next to each other, they will be as far apart as the sum of their adjacent margins.
+
+```css
+#img-one {
+  margin-right: 20px;
+}
+
+#img-two {
+  margin-left: 20px;
+}
+```
+
+In this example, the space between the #img-one and #img-two borders is 40 pixels. The right margin of #img-one (20px) and the left margin of #img-two (20px) add to make a total margin of 40 pixels.
+
+Unlike horizontal margins, vertical margins do not add. Instead, the larger of the two vertical margins sets the distance between adjacent elements.
+
+```css
+#img-one {
+  margin-bottom: 30px;
+}
+
+#img-two {
+  margin-top: 20px;
+}
+```
